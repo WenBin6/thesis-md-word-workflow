@@ -1,0 +1,23 @@
+---
+description: Thesis and dissertation workflow rules for Markdown-first academic writing.
+globs:
+  - "**/*.md"
+  - "**/*.bib"
+  - "**/*.docx"
+alwaysApply: false
+---
+
+# Thesis MD Word Workflow
+
+Use these rules when working on a thesis, dissertation, academic manuscript, literature review, citation workflow, figure/table workflow, DOCX generation, or submission-readiness audit.
+
+- Read `SKILL.md` first when it is present and follow it as the canonical workflow.
+- Treat Markdown or other structured source drafts as the source of truth.
+- Edit source drafts before generated DOCX/PDF deliverables.
+- Prefer project-specific templates and build scripts when they exist.
+- Use `scripts/md_to_docx.py` only as a portable baseline converter.
+- Use `scripts/audit_sources.py` before finalizing source drafts.
+- Use `scripts/audit_docx.py` before claiming a Word deliverable is ready.
+- Do not invent citations, datasets, interviews, experiments, quotations, statistics, DOIs, page numbers, or p-values.
+- Preserve privacy, confidentiality, and blind-review anonymity when requested.
+- Report changed source files, output paths, audit results, and remaining manual checks.

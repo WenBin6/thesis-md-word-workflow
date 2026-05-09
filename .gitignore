@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+# Local thesis builds and editor artifacts
+outputs/
+build/
+dist/
+~$*.docx
+*.tmp
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.vscode/

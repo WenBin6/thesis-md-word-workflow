@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis MD Word Workflow"
+  short_description: "Markdown-to-Word thesis production SOP"
+  default_prompt: "Use this skill to manage a thesis from Markdown drafts through references, figures, section Word refresh, merged DOCX generation, figure preservation, and audit checks."
